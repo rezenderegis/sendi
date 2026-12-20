@@ -46,10 +46,4 @@ export class UpdateSiteAdminDto {
   @IsOptional()
   @IsBoolean()
   isActive?: boolean;
-
-  // Permite ao admin da plataforma editar o HTML de qualquer site — usado
-  // pelos comandos site:baixar / site:enviar do sendi-web.
-  @IsOptional()
-  @IsString()
-  content?: string;
 }
